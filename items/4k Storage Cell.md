@@ -1,14 +1,14 @@
 # 4k Storage Cell
 
 ## Texture
-<img src="../images/items/4k_storage_cell.png" alt="4k_storage_cell" width="64"/>
+<img src="images/items/4k_storage_cell.png" alt="4k_storage_cell" width="64"/>
 
 ## Recipe
 
 ### Ingredients
 
 ### Pattern
-<img src="../images/recipes/4k_storage_cell.png" alt="4k_storage_cell" width="256"/>
+<img src="images/recipes/4k_storage_cell.png" alt="4k_storage_cell" width="256"/>
 
 ### Materials
 | Name | Quantity |
@@ -16,7 +16,7 @@
 | Gold Block | 4 |
 | Diamond | 2 |
 | Redstone Dust | 2 |
-| [1k Storage Cell](<1k Storage Cell.md>) | 1 |
+| [1k Storage Cell](<1k-Storage-Cell>) | 1 |
 
 **Total Raw Materials:**
 

@@ -1,14 +1,14 @@
 # 1k Storage Cell
 
 ## Texture
-<img src="../images/items/1k_storage_cell.png" alt="1k_storage_cell" width="64"/>
+<img src="images/items/1k_storage_cell.png" alt="1k_storage_cell" width="64"/>
 
 ## Recipe
 
 ### Ingredients
 
 ### Pattern
-<img src="../images/recipes/1k_storage_cell.png" alt="1k_storage_cell" width="256"/>
+<img src="images/recipes/1k_storage_cell.png" alt="1k_storage_cell" width="256"/>
 
 ### Materials
 | Name | Quantity |
@@ -16,7 +16,7 @@
 | Iron Block | 4 |
 | Gold Ingot | 2 |
 | Redstone Dust | 2 |
-| [Storage Core](<Storage Core.md>) | 1 |
+| [Storage Core](<Storage-Core>) | 1 |
 
 **Total Raw Materials:**
 

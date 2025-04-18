@@ -1,14 +1,14 @@
 # 64k Storage Cell
 
 ## Texture
-<img src="../images/items/64k_storage_cell.png" alt="64k_storage_cell" width="64"/>
+<img src="images/items/64k_storage_cell.png" alt="64k_storage_cell" width="64"/>
 
 ## Recipe
 
 ### Ingredients
 
 ### Pattern
-<img src="../images/recipes/64k_storage_cell.png" alt="64k_storage_cell" width="256"/>
+<img src="images/recipes/64k_storage_cell.png" alt="64k_storage_cell" width="256"/>
 
 ### Materials
 | Name | Quantity |
@@ -16,7 +16,7 @@
 | Netherite Ingot | 4 |
 | Diamond Block | 2 |
 | Eye of Ender | 2 |
-| [16k Storage Cell](<16k Storage Cell.md>) | 1 |
+| [16k Storage Cell](<16k-Storage-Cell>) | 1 |
 
 **Total Raw Materials:**
 

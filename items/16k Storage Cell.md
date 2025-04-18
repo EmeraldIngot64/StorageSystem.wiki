@@ -1,14 +1,14 @@
 # 16k Storage Cell
 
 ## Texture
-<img src="../images/items/16k_storage_cell.png" alt="16k_storage_cell" width="64"/>
+<img src="images/items/16k_storage_cell.png" alt="16k_storage_cell" width="64"/>
 
 ## Recipe
 
 ### Ingredients
 
 ### Pattern
-<img src="../images/recipes/16k_storage_cell.png" alt="16k_storage_cell" width="256"/>
+<img src="images/recipes/16k_storage_cell.png" alt="16k_storage_cell" width="256"/>
 
 ### Materials
 | Name | Quantity |
@@ -16,7 +16,7 @@
 | Emerald Block | 4 |
 | Gold Block | 2 |
 | Redstone Block | 2 |
-| [4k Storage Cell](<4k Storage Cell.md>) | 1 |
+| [4k Storage Cell](<4k-Storage-Cell>) | 1 |
 
 **Total Raw Materials:**
 

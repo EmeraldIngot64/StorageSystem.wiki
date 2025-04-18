@@ -1,14 +1,14 @@
 # 256k Storage Cell
 
 ## Texture
-<img src="../images/items/256k_storage_cell.png" alt="256k_storage_cell" width="64"/>
+<img src="images/items/256k_storage_cell.png" alt="256k_storage_cell" width="64"/>
 
 ## Recipe
 
 ### Ingredients
 
 ### Pattern
-<img src="../images/recipes/256k_storage_cell.png" alt="256k_storage_cell" width="256"/>
+<img src="images/recipes/256k_storage_cell.png" alt="256k_storage_cell" width="256"/>
 
 ### Materials
 | Name | Quantity |
@@ -16,7 +16,7 @@
 | Dragon's Breath | 4 |
 | Shulker Shell | 2 |
 | Netherite Block | 2 |
-| [64k Storage Cell](<64k Storage Cell.md>) | 1 |
+| [64k Storage Cell](<64k-Storage-Cell>) | 1 |
 
 **Total Raw Materials:**
 

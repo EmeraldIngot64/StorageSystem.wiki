@@ -1,14 +1,14 @@
 # Storage Terminal
 
 ## Texture
-<img src="../images/items/storage_terminal.png" alt="storage_terminal" width="64"/>
+<img src="images/items/storage_terminal.png" alt="storage_terminal" width="64"/>
 
 ## Recipe
 
 ### Ingredients
 
 ### Pattern
-<img src="../images/recipes/storage_terminal.png" alt="storage_terminal" width="256"/>
+<img src="images/recipes/storage_terminal.png" alt="storage_terminal" width="256"/>
 
 ### Materials
 | Name | Quantity |
@@ -19,5 +19,5 @@
 | Ender Pearl | 1 |
 
 ## Information
-Used to access the nearest online [Storage Controller](<Storage Controller.md>) that is not in use
+Used to access the nearest online [Storage Controller](<Storage-Controller>) that is not in use
 
