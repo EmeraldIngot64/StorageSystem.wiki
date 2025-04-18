@@ -16,7 +16,7 @@
 | Iron Block | 4 |
 | Gold Ingot | 2 |
 | Redstone Dust | 2 |
-| [Storage Core](storage_core.md) | 1 |
+| [Storage Core](<Storage Core.md>) | 1 |
 
 **Total Raw Materials:**
 

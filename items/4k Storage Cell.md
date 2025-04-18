@@ -16,7 +16,7 @@
 | Gold Block | 4 |
 | Diamond | 2 |
 | Redstone Dust | 2 |
-| [1k Storage Cell](1k_storage_cell.md) | 1 |
+| [1k Storage Cell](<1k Storage Cell.md>) | 1 |
 
 **Total Raw Materials:**
 

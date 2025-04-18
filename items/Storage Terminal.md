@@ -19,5 +19,5 @@
 | Ender Pearl | 1 |
 
 ## Information
-Used to access the nearest online [Storage Controller](storage_controller.md) that is not in use
+Used to access the nearest online [Storage Controller](<Storage Controller.md>) that is not in use
 
