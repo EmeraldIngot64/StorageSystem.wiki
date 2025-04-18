@@ -1,14 +1,14 @@
 # 16k Storage Cell
 
 ## Texture
-<img src="../assets/items/16k_storage_cell.png" alt="16k_storage_cell" width="64"/>
+<img src="../images/items/16k_storage_cell.png" alt="16k_storage_cell" width="64"/>
 
 ## Recipe
 
 ### Ingredients
 
 ### Pattern
-<img src="../assets/recipes/16k_storage_cell.png" alt="16k_storage_cell" width="256"/>
+<img src="../images/recipes/16k_storage_cell.png" alt="16k_storage_cell" width="256"/>
 
 ### Materials
 | Name | Quantity |

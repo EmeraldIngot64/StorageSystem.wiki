@@ -4,11 +4,11 @@ Currently, this plugin is extremely simple
 There are 5 different types of storage cells
 | Name | Texture |
 | ---- | ------- |
-| [1k Storage Cell](<items/1k Storage Cell.md>) | <img src="assets/items/1k_storage_cell.png" alt="1k_storage_cell" width="32"/>|
-| [4k Storage Cell](<items/4k Storage Cell.md>) | <img src="assets/items/4k_storage_cell.png" alt="4k_storage_cell" width="32"/>|
-| [16k Storage Cell](<items/16k Storage Cell.md>) | <img src="assets/items/16k_storage_cell.png" alt="16k_storage_cell" width="32"/>|
-| [64k Storage Cell](<items/64k Storage Cell.md>) | <img src="assets/items/64k_storage_cell.png" alt="64k_storage_cell" width="32"/>|
-| [256k Storage Cell](<items/256k Storage Cell.md>) | <img src="assets/items/256k_storage_cell.png" alt="256k_storage_cell" width="32"/>|
+| [1k Storage Cell](<items/1k Storage Cell.md>) | <img src="images/items/1k_storage_cell.png" alt="1k_storage_cell" width="32"/>|
+| [4k Storage Cell](<items/4k Storage Cell.md>) | <img src="images/items/4k_storage_cell.png" alt="4k_storage_cell" width="32"/>|
+| [16k Storage Cell](<items/16k Storage Cell.md>) | <img src="images/items/16k_storage_cell.png" alt="16k_storage_cell" width="32"/>|
+| [64k Storage Cell](<items/64k Storage Cell.md>) | <img src="images/items/64k_storage_cell.png" alt="64k_storage_cell" width="32"/>|
+| [256k Storage Cell](<items/256k Storage Cell.md>) | <img src="images/items/256k_storage_cell.png" alt="256k_storage_cell" width="32"/>|
 
 
 
@@ -20,9 +20,9 @@ There are also a few supporting items that enable you to use the storage cells
 
 | Name | Texture |
 | ---- | ------- |
-| [Storage Core](<items/Storage Core.md>) | <img src="assets/items/storage_core.png" alt="storage_core" width="32"/>|
-| [Storage Controller](<items/Storage Controller.md>) | <img src="assets/items/storage_controller.png" alt="dispenser" width="32"/>|
-| [Storage Terminal](<items/Storage Terminal.md>) | <img src="assets/items/storage_terminal.png" alt="storage_terminal" width="32"/>|
+| [Storage Core](<items/Storage Core.md>) | <img src="images/items/storage_core.png" alt="storage_core" width="32"/>|
+| [Storage Controller](<items/Storage Controller.md>) | <img src="images/items/storage_controller.png" alt="dispenser" width="32"/>|
+| [Storage Terminal](<items/Storage Terminal.md>) | <img src="images/items/storage_terminal.png" alt="storage_terminal" width="32"/>|
 
 Much like in AE2, the previous storage cell is required to craft the next bigger size. The first 1k storage cell is crafted using the storage core.
 

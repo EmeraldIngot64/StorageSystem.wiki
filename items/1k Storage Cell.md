@@ -1,14 +1,14 @@
 # 1k Storage Cell
 
 ## Texture
-<img src="../assets/items/1k_storage_cell.png" alt="1k_storage_cell" width="64"/>
+<img src="../images/items/1k_storage_cell.png" alt="1k_storage_cell" width="64"/>
 
 ## Recipe
 
 ### Ingredients
 
 ### Pattern
-<img src="../assets/recipes/1k_storage_cell.png" alt="1k_storage_cell" width="256"/>
+<img src="../images/recipes/1k_storage_cell.png" alt="1k_storage_cell" width="256"/>
 
 ### Materials
 | Name | Quantity |

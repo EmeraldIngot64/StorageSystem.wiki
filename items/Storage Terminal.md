@@ -1,14 +1,14 @@
 # Storage Terminal
 
 ## Texture
-<img src="../assets/items/storage_terminal.png" alt="storage_terminal" width="64"/>
+<img src="../images/items/storage_terminal.png" alt="storage_terminal" width="64"/>
 
 ## Recipe
 
 ### Ingredients
 
 ### Pattern
-<img src="../assets/recipes/storage_terminal.png" alt="storage_terminal" width="256"/>
+<img src="../images/recipes/storage_terminal.png" alt="storage_terminal" width="256"/>
 
 ### Materials
 | Name | Quantity |
