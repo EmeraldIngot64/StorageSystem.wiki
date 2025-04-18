@@ -1,14 +1,14 @@
 # 64k Storage Cell
 
 ## Texture
-<img src=".././images/items/64k_storage_cell.png" alt="64k_storage_cell" width="64"/>
+<img src="../images/items/64k_storage_cell.png" alt="64k_storage_cell" width="64"/>
 
 ## Recipe
 
 ### Ingredients
 
 ### Pattern
-<img src=".././images/recipes/64k_storage_cell.png" alt="64k_storage_cell" width="256"/>
+<img src="../images/recipes/64k_storage_cell.png" alt="64k_storage_cell" width="256"/>
 
 ### Materials
 | Name | Quantity |

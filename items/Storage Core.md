@@ -1,14 +1,14 @@
 # Storage Core
 
 ## Texture
-<img src=".././images/items/storage_core.png" alt="storage_core" width="64"/>
+<img src="../images/items/storage_core.png" alt="storage_core" width="64"/>
 
 ## Recipe
 
 ### Ingredients
 
 ### Pattern
-<img src=".././images/recipes/storage_core.png" alt="storage_core" width="256"/>
+<img src="../images/recipes/storage_core.png" alt="storage_core" width="256"/>
 
 ### Materials
 | Name | Quantity |
