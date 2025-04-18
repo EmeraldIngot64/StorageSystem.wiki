@@ -1,14 +1,14 @@
 # Storage Controller
 
 ## Texture
-<img src="../../images/items/storage_controller.png" alt="storage_controller" width="64"/>
+<img src=".././images/items/storage_controller.png" alt="storage_controller" width="64"/>
 
 ## Recipe
 
 ### Ingredients
 
 ### Pattern
-<img src="../../images/recipes/storage_controller.png" alt="storage_controller" width="256"/>
+<img src=".././images/recipes/storage_controller.png" alt="storage_controller" width="256"/>
 
 ### Materials
 | Name | Quantity |
