@@ -1,5 +1,3 @@
-# Storage Core
-
 ## Texture
 <img src="images/items/storage_core.png" alt="storage_core" width="64"/>
 
@@ -19,5 +17,5 @@
 | Redstone | 1 |
 
 ## Information
-Used to craft the 1k Storage Cell and the Storage Controller
+Used to craft the [1k Storage Cell](1k-Storage-Cell) and the [Storage Controller](Storage-Controller)
 

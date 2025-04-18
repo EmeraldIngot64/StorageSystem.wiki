@@ -1,5 +1,3 @@
-# 16k Storage Cell
-
 ## Texture
 <img src="images/items/16k_storage_cell.png" alt="16k_storage_cell" width="64"/>
 

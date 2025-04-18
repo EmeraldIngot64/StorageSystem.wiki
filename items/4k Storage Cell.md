@@ -1,5 +1,3 @@
-# 4k Storage Cell
-
 ## Texture
 <img src="images/items/4k_storage_cell.png" alt="4k_storage_cell" width="64"/>
 

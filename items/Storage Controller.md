@@ -1,5 +1,3 @@
-# Storage Controller
-
 ## Texture
 <img src="images/items/storage_controller.png" alt="storage_controller" width="64"/>
 

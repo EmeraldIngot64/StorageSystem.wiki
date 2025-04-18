@@ -1,5 +1,3 @@
-# Storage Terminal
-
 ## Texture
 <img src="images/items/storage_terminal.png" alt="storage_terminal" width="64"/>
 
