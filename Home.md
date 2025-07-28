@@ -38,10 +38,9 @@ The storage terminal is used to access the cell's contents once it is loaded int
 
 # Planned Features
 - Removing items from the storage controller with hoppers and filters
+
 - Transferring items faster than traditional vanilla hoppers can
-- QOL fixes related to the Storage Terminal GUI
-    - disabling page buttons when a "next page" is not available
-    - indicating that the current screen is the result of a search
+
 - Utility commands to list cell UUIDs in the database and create a storage cell from them (for admins to restore lost storage cells)
 
 # Technical Information
