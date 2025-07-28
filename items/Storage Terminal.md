@@ -17,5 +17,7 @@
 | Ender Pearl | 1 |
 
 ## Information
-Used to access the nearest online [Storage Controller](<Storage-Controller>) that is not in use
+
+**Right-Click** Opens the currently paired [Storage Controller](<Storage-Controller>) as long as it is within 10 blocks of the player
+**Shift Right-Clicking** on a Storage Controller pairs the Storage Terminal with that controller
 

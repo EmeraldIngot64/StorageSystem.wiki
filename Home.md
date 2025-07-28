@@ -46,5 +46,4 @@ The storage terminal is used to access the cell's contents once it is loaded int
 
 # Technical Information
 - On the backend, StorageSystem uses an SQLite database to store items
-- When first put into a controller, a storage cell is assigned a random UUID
-- This UUID is stored in the database along with each item "in" the cell
+- Each storage cell is assigned a random UUID which is used to identify the items stored in it in the database
